@@ -1,0 +1,20 @@
+{
+  "resweights/aug_117.pt": "4c7713b01b260bb8f82e337cf51f3aa1508519ea6acb08d629b11db6f7185784",
+  "resweights/aug_208.pt": "569fbd98767cae5ca1feb415a4af98ffcc74d2eb30fe1f94a19fd0f9778a1696",
+  "resweights/aug_71.pt": "fcba6b6021ffcf02b4a0c47341c2d2e205e5069af0a1831622e20915df6d2218",
+  "resweights/relative_117.pt": "898a13709d1939e835cf9e3e866f52f8f8367ecc0e806481ae3e6f970381b379",
+  "resweights/relative_208.pt": "637c057ada2bdddb4bde729158b24354b2a9164a74fbd86ca1e684d99ad042a9",
+  "resweights/relative_71.pt": "0184e2184e3ae78c5f7ee1d4977607759b46b79aadde92267f1a8ff3248331d3",
+  "weights/aug_117.pt": "375854e0ae987b7deedef05c69c9eca3aeaab1f1c26613ce406dc48b41dad7a3",
+  "weights/aug_208.pt": "58ddfd3ac020bd3f08c68e913366313810aa4d2b89bc051dd6c636f4ad02e24c",
+  "weights/aug_71.pt": "4cc20600e4245d98dd319af2c0ca8ae40d8696b1fd3ff4bea7b793a4fd265a1d",
+  "weights/fusion_117.pt": "6c2c1dc33337af49cc70a7d87d360d72b0fe80c78a0881c809a254184fd69136",
+  "weights/fusion_208.pt": "902026ad365532b42c185adb63778d43202f540824b44c8b3a626b6c801a08f9",
+  "weights/fusion_71.pt": "1c48588acd8c866edd1e74d73d8c85bc1456a42aef77a192080ef42b8396b91d",
+  "weights/relative_117.pt": "6fbfd44edb7a241caf9730b41d8776ccfefaad85a5c37e8da623767aee421847",
+  "weights/relative_208.pt": "645c22831c259d43e61fa89d592722578b5e0264b0af590595f1d6b176cc53d5",
+  "weights/relative_71.pt": "17bbca2d01fb168e4918d93a6429c159eba1062dce8b30d0c2f518d565db2eae",
+  "weights/relative_nce_117.pt": "384f8c536825cb758d1f5dc466042f2ecaacdc2b56c7cdd636d4d8cb6d8a9074",
+  "weights/relative_nce_208.pt": "0982dba3383e30bfef34bc6f08bdf01caeffb760392004ea71aafc3884f64f66",
+  "weights/relative_nce_71.pt": "a116a5c21ee3de2c440333ee4a08f6f29d84ba5e70afb65046cbc38ed96124f3"
+}

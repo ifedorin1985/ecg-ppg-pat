@@ -1,0 +1,54 @@
+{
+  "plan_sha256": "62471351385316772caefe9bfa204ba688b27da718eeaeecf930a06a733d9020",
+  "n_records": 400,
+  "verified_sha256": 400,
+  "center_ms": 490,
+  "median_ms": 488.0,
+  "center_records": 157,
+  "center_q25_q75": [
+    408.0,
+    528.0
+  ],
+  "unique_hashes": 400,
+  "flow": {
+    "three": {
+      "recordings": 213,
+      "count": 213
+    },
+    "complete": {
+      "recordings": 201,
+      "count": 89091
+    },
+    "screened": {
+      "recordings": 152,
+      "count": 36577
+    },
+    "good": {
+      "recordings": 148,
+      "count": 30336
+    },
+    "near": {
+      "recordings": 133,
+      "count": 13749
+    },
+    "change": {
+      "recordings": 98,
+      "count": 1481
+    },
+    "timing": {
+      "recordings": 98,
+      "count": 1474
+    },
+    "conflict": {
+      "recordings": 24,
+      "count": 647924
+    },
+    "dup": {
+      "recordings": 31,
+      "count": 1740153
+    }
+  },
+  "max_pairs_per_timing_record": 100,
+  "median_pairs_per_timing_record": 7.5,
+  "n_timing_up": 676
+}
