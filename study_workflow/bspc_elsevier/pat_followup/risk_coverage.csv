@@ -1,0 +1,545 @@
+scope,method,coverage,accuracy
+VitalDB,absolute change,5.000000,91.605456
+VitalDB,absolute change,7.500000,89.052116
+VitalDB,absolute change,10.000000,86.222455
+VitalDB,absolute change,12.500000,83.735572
+VitalDB,absolute change,15.000000,81.539000
+VitalDB,absolute change,17.500000,82.611303
+VitalDB,absolute change,20.000000,83.244049
+VitalDB,absolute change,22.500000,83.677276
+VitalDB,absolute change,25.000000,83.178626
+VitalDB,absolute change,27.500000,81.978362
+VitalDB,absolute change,30.000000,81.894663
+VitalDB,absolute change,32.500000,81.607676
+VitalDB,absolute change,35.000000,81.146005
+VitalDB,absolute change,37.500000,81.042322
+VitalDB,absolute change,40.000000,80.593672
+VitalDB,absolute change,42.500000,80.123050
+VitalDB,absolute change,45.000000,79.933812
+VitalDB,absolute change,47.500000,79.665323
+VitalDB,absolute change,50.000000,79.023180
+VitalDB,absolute change,52.500000,78.388560
+VitalDB,absolute change,55.000000,77.913220
+VitalDB,absolute change,57.500000,77.494158
+VitalDB,absolute change,60.000000,77.274494
+VitalDB,absolute change,62.500000,76.218640
+VitalDB,absolute change,64.345218,75.597121
+VitalDB,absolute change,65.000000,75.385056
+VitalDB,absolute change,67.500000,74.285524
+VitalDB,absolute change,70.000000,73.527513
+VitalDB,absolute change,72.500000,72.747886
+VitalDB,spread score,5.000000,87.408185
+VitalDB,spread score,7.500000,85.344526
+VitalDB,spread score,10.000000,85.309549
+VitalDB,spread score,12.500000,84.889822
+VitalDB,spread score,15.000000,84.968520
+VitalDB,spread score,17.500000,83.544446
+VitalDB,spread score,20.000000,84.029381
+VitalDB,spread score,22.500000,83.111811
+VitalDB,spread score,25.000000,83.184680
+VitalDB,spread score,27.500000,82.946994
+VitalDB,spread score,30.000000,82.826163
+VitalDB,spread score,32.500000,82.008233
+VitalDB,spread score,35.000000,81.818068
+VitalDB,spread score,37.500000,80.557638
+VitalDB,spread score,40.000000,80.705666
+VitalDB,spread score,42.500000,80.495031
+VitalDB,spread score,45.000000,80.179550
+VitalDB,spread score,47.500000,78.571823
+VitalDB,spread score,50.000000,79.013641
+VitalDB,spread score,52.500000,78.414031
+VitalDB,spread score,55.000000,78.092149
+VitalDB,spread score,57.500000,77.787225
+VitalDB,spread score,60.000000,76.760106
+VitalDB,spread score,62.500000,75.886674
+VitalDB,spread score,64.345218,75.361786
+VitalDB,spread score,65.000000,75.228025
+VitalDB,spread score,67.500000,74.430486
+VitalDB,spread score,70.000000,73.467246
+VitalDB,spread score,72.500000,72.979219
+External,absolute change,5.000000,92.074864
+External,absolute change,7.500000,89.166111
+External,absolute change,10.000000,87.715206
+External,absolute change,12.500000,86.472102
+External,absolute change,15.000000,84.769799
+External,absolute change,17.500000,84.504837
+External,absolute change,20.000000,84.702433
+External,absolute change,22.500000,84.106356
+External,absolute change,25.000000,84.072853
+External,absolute change,27.500000,83.688175
+External,absolute change,30.000000,83.203168
+External,absolute change,32.500000,82.812540
+External,absolute change,35.000000,82.209864
+External,absolute change,37.500000,81.924739
+External,absolute change,40.000000,81.453676
+External,absolute change,42.500000,81.129333
+External,absolute change,45.000000,80.650089
+External,absolute change,47.500000,80.534632
+External,absolute change,50.000000,80.462250
+External,absolute change,52.500000,79.862455
+External,absolute change,55.000000,79.440899
+External,absolute change,57.500000,79.056001
+External,absolute change,60.000000,78.708465
+External,absolute change,62.500000,78.155882
+External,absolute change,64.345218,77.742210
+External,absolute change,65.000000,77.601063
+External,absolute change,67.500000,77.015975
+External,absolute change,70.000000,76.279532
+External,absolute change,72.500000,75.639960
+External,absolute change,75.000000,75.043027
+External,absolute change,77.500000,74.378970
+External,spread score,5.000000,96.001333
+External,spread score,7.500000,94.600213
+External,spread score,10.000000,94.335222
+External,spread score,12.500000,93.335555
+External,spread score,15.000000,91.114073
+External,spread score,17.500000,90.255629
+External,spread score,20.000000,87.411141
+External,spread score,22.500000,86.078715
+External,spread score,25.000000,85.353030
+External,spread score,27.500000,83.972009
+External,spread score,30.000000,83.544374
+External,spread score,32.500000,83.254300
+External,spread score,35.000000,82.902128
+External,spread score,37.500000,82.583583
+External,spread score,40.000000,82.255915
+External,spread score,42.500000,81.714919
+External,spread score,45.000000,81.191455
+External,spread score,47.500000,80.506147
+External,spread score,50.000000,80.073309
+External,spread score,52.500000,79.339540
+External,spread score,55.000000,78.794947
+External,spread score,57.500000,78.222477
+External,spread score,60.000000,78.096190
+External,spread score,62.500000,77.597643
+External,spread score,64.345218,77.472812
+External,spread score,65.000000,77.348736
+External,spread score,67.500000,76.636430
+External,spread score,70.000000,76.355501
+External,spread score,72.500000,75.671456
+External,spread score,75.000000,74.734348
+External,spread score,77.500000,74.269061
+Raw replay,absolute change,5.000000,74.257028
+Raw replay,absolute change,7.500000,72.118778
+Raw replay,absolute change,10.000000,70.381526
+Raw replay,absolute change,12.500000,73.325560
+Raw replay,absolute change,15.000000,73.315484
+Raw replay,absolute change,17.500000,73.362280
+Raw replay,absolute change,20.000000,73.658921
+Raw replay,absolute change,22.500000,73.212604
+Raw replay,absolute change,25.000000,73.102938
+Raw replay,absolute change,27.500000,73.540917
+Raw replay,absolute change,30.000000,73.413156
+Raw replay,absolute change,32.500000,73.412471
+Raw replay,absolute change,35.000000,73.168388
+Raw replay,absolute change,37.500000,72.918625
+Raw replay,absolute change,40.000000,72.882487
+Raw replay,absolute change,42.500000,72.583983
+Raw replay,absolute change,45.000000,72.291547
+Raw replay,absolute change,47.500000,72.058157
+Raw replay,absolute change,50.000000,71.848107
+Raw replay,absolute change,52.500000,71.634523
+Raw replay,absolute change,55.000000,71.282383
+Raw replay,absolute change,57.500000,70.935729
+Raw replay,absolute change,60.000000,70.586048
+Raw replay,absolute change,62.500000,69.818162
+Raw replay,absolute change,64.345218,69.375713
+Raw replay,absolute change,65.000000,69.257090
+Raw replay,absolute change,67.500000,68.825346
+Raw replay,absolute change,70.000000,68.402180
+Raw replay,absolute change,72.500000,67.831479
+Raw replay,spread score,5.000000,71.987952
+Raw replay,spread score,7.500000,67.871486
+Raw replay,spread score,10.000000,66.767068
+Raw replay,spread score,12.500000,67.469880
+Raw replay,spread score,15.000000,70.214190
+Raw replay,spread score,17.500000,71.181870
+Raw replay,spread score,20.000000,72.068273
+Raw replay,spread score,22.500000,72.765135
+Raw replay,spread score,25.000000,72.601517
+Raw replay,spread score,27.500000,72.800292
+Raw replay,spread score,30.000000,72.222222
+Raw replay,spread score,32.500000,72.505406
+Raw replay,spread score,35.000000,72.375215
+Raw replay,spread score,37.500000,71.534623
+Raw replay,spread score,40.000000,71.445783
+Raw replay,spread score,42.500000,71.455570
+Raw replay,spread score,45.000000,71.552878
+Raw replay,spread score,47.500000,71.813570
+Raw replay,spread score,50.000000,71.485944
+Raw replay,spread score,52.500000,71.393909
+Raw replay,spread score,55.000000,70.901789
+Raw replay,spread score,57.500000,70.457919
+Raw replay,spread score,60.000000,70.498661
+Raw replay,spread score,62.500000,69.991968
+Raw replay,spread score,64.345218,69.501893
+Raw replay,spread score,65.000000,69.277108
+Raw replay,spread score,67.500000,68.671724
+Raw replay,spread score,70.000000,68.330465
+Raw replay,spread score,72.500000,67.788395
+100 Hz replay,absolute change,5.000000,100.000000
+100 Hz replay,absolute change,7.500000,98.678560
+100 Hz replay,absolute change,10.000000,99.008920
+100 Hz replay,absolute change,12.500000,99.207136
+100 Hz replay,absolute change,15.000000,99.339280
+100 Hz replay,absolute change,17.500000,98.263840
+100 Hz replay,absolute change,20.000000,98.017839
+100 Hz replay,absolute change,22.500000,97.017018
+100 Hz replay,absolute change,25.000000,95.896928
+100 Hz replay,absolute change,27.500000,95.119407
+100 Hz replay,absolute change,30.000000,94.516022
+100 Hz replay,absolute change,32.500000,92.738258
+100 Hz replay,absolute change,35.000000,92.769941
+100 Hz replay,absolute change,37.500000,92.178917
+100 Hz replay,absolute change,40.000000,92.086339
+100 Hz replay,absolute change,42.500000,91.901562
+100 Hz replay,absolute change,45.000000,91.727539
+100 Hz replay,absolute change,47.500000,91.443807
+100 Hz replay,absolute change,50.000000,90.971259
+100 Hz replay,absolute change,52.500000,90.911322
+100 Hz replay,absolute change,55.000000,90.358977
+100 Hz replay,absolute change,57.500000,89.790150
+100 Hz replay,absolute change,60.000000,89.420853
+100 Hz replay,absolute change,62.500000,89.126070
+100 Hz replay,absolute change,64.345218,89.246025
+100 Hz replay,absolute change,65.000000,89.273767
+100 Hz replay,absolute change,67.500000,89.374738
+100 Hz replay,absolute change,70.000000,89.049919
+100 Hz replay,absolute change,72.500000,88.693832
+100 Hz replay,absolute change,75.000000,88.437397
+100 Hz replay,absolute change,77.500000,87.757672
+100 Hz replay,absolute change,80.000000,87.040708
+100 Hz replay,absolute change,82.500000,86.542331
+100 Hz replay,absolute change,85.000000,85.763508
+100 Hz replay,absolute change,87.500000,84.969437
+100 Hz replay,absolute change,90.000000,84.167886
+100 Hz replay,spread score,5.000000,100.000000
+100 Hz replay,spread score,7.500000,100.000000
+100 Hz replay,spread score,10.000000,100.000000
+100 Hz replay,spread score,12.500000,98.414272
+100 Hz replay,spread score,15.000000,97.357119
+100 Hz replay,spread score,17.500000,97.613148
+100 Hz replay,spread score,20.000000,96.531219
+100 Hz replay,spread score,22.500000,96.035679
+100 Hz replay,spread score,25.000000,96.054262
+100 Hz replay,spread score,27.500000,96.035679
+100 Hz replay,spread score,30.000000,96.366039
+100 Hz replay,spread score,32.500000,95.425783
+100 Hz replay,spread score,35.000000,95.084714
+100 Hz replay,spread score,37.500000,94.801687
+100 Hz replay,spread score,40.000000,93.805748
+100 Hz replay,spread score,42.500000,93.764575
+100 Hz replay,spread score,45.000000,92.950116
+100 Hz replay,spread score,47.500000,91.805331
+100 Hz replay,spread score,50.000000,90.906838
+100 Hz replay,spread score,52.500000,90.704296
+100 Hz replay,spread score,55.000000,90.449590
+100 Hz replay,spread score,57.500000,90.175378
+100 Hz replay,spread score,60.000000,89.593657
+100 Hz replay,spread score,62.500000,89.289726
+100 Hz replay,spread score,64.345218,89.478395
+100 Hz replay,spread score,65.000000,89.332546
+100 Hz replay,spread score,67.500000,88.895948
+100 Hz replay,spread score,70.000000,88.721911
+100 Hz replay,spread score,72.500000,88.328321
+100 Hz replay,spread score,75.000000,87.851008
+100 Hz replay,spread score,77.500000,87.339749
+100 Hz replay,spread score,80.000000,86.736042
+100 Hz replay,spread score,82.500000,86.029546
+100 Hz replay,spread score,85.000000,85.541888
+100 Hz replay,spread score,87.500000,84.769989
+100 Hz replay,spread score,90.000000,84.142716
+Barcelona,absolute change,5.000000,76.503110
+Barcelona,absolute change,7.500000,79.122322
+Barcelona,absolute change,10.000000,79.146510
+Barcelona,absolute change,12.500000,78.049921
+Barcelona,absolute change,15.000000,78.462720
+Barcelona,absolute change,17.500000,77.798730
+Barcelona,absolute change,20.000000,77.867312
+Barcelona,absolute change,22.500000,78.326499
+Barcelona,absolute change,25.000000,78.299931
+Barcelona,absolute change,27.500000,77.681815
+Barcelona,absolute change,30.000000,77.132025
+Barcelona,absolute change,32.500000,76.496699
+Barcelona,absolute change,35.000000,76.071501
+Barcelona,absolute change,37.500000,75.784381
+Barcelona,absolute change,40.000000,75.504178
+Barcelona,absolute change,42.500000,75.237388
+Barcelona,absolute change,45.000000,75.179397
+Barcelona,absolute change,47.500000,75.127510
+Barcelona,absolute change,50.000000,75.080812
+Barcelona,absolute change,52.500000,74.807164
+Barcelona,absolute change,55.000000,74.452557
+Barcelona,absolute change,57.500000,74.101861
+Barcelona,absolute change,60.000000,73.780390
+Barcelona,absolute change,62.500000,73.445707
+Barcelona,absolute change,64.345218,72.818165
+Barcelona,absolute change,65.000000,72.604045
+Barcelona,absolute change,67.500000,71.909243
+Barcelona,absolute change,70.000000,71.457458
+Barcelona,absolute change,72.500000,71.036831
+Barcelona,absolute change,75.000000,70.604079
+Barcelona,absolute change,77.500000,70.113129
+Barcelona,spread score,5.000000,72.356600
+Barcelona,spread score,7.500000,77.401520
+Barcelona,spread score,10.000000,77.401520
+Barcelona,spread score,12.500000,77.332412
+Barcelona,spread score,15.000000,79.566920
+Barcelona,spread score,17.500000,79.025570
+Barcelona,spread score,20.000000,78.415112
+Barcelona,spread score,22.500000,78.192429
+Barcelona,spread score,25.000000,78.260440
+Barcelona,spread score,27.500000,78.155431
+Barcelona,spread score,30.000000,77.297858
+Barcelona,spread score,32.500000,76.396789
+Barcelona,spread score,35.000000,75.910751
+Barcelona,spread score,37.500000,76.013591
+Barcelona,spread score,40.000000,75.846579
+Barcelona,spread score,42.500000,75.479491
+Barcelona,spread score,45.000000,75.735238
+Barcelona,spread score,47.500000,75.331296
+Barcelona,spread score,50.000000,75.397374
+Barcelona,spread score,52.500000,75.273966
+Barcelona,spread score,55.000000,74.624615
+Barcelona,spread score,57.500000,73.636609
+Barcelona,spread score,60.000000,73.748643
+Barcelona,spread score,62.500000,73.232896
+Barcelona,spread score,64.345218,72.827117
+Barcelona,spread score,65.000000,72.936048
+Barcelona,spread score,67.500000,72.280325
+Barcelona,spread score,70.000000,71.431392
+Barcelona,spread score,72.500000,70.736125
+Barcelona,spread score,75.000000,70.738309
+Barcelona,spread score,77.500000,70.063758
+EPIC,absolute change,5.000000,100.000000
+EPIC,absolute change,7.500000,93.066322
+EPIC,absolute change,10.000000,85.271318
+EPIC,absolute change,12.500000,81.395349
+EPIC,absolute change,15.000000,78.696526
+EPIC,absolute change,17.500000,74.464747
+EPIC,absolute change,20.000000,72.868217
+EPIC,absolute change,22.500000,74.712891
+EPIC,absolute change,25.000000,73.717239
+EPIC,absolute change,27.500000,71.355415
+EPIC,absolute change,30.000000,70.241171
+EPIC,absolute change,32.500000,70.153619
+EPIC,absolute change,35.000000,69.373693
+EPIC,absolute change,37.500000,67.355728
+EPIC,absolute change,40.000000,65.555556
+EPIC,absolute change,42.500000,65.151745
+EPIC,absolute change,45.000000,63.726194
+EPIC,absolute change,47.500000,62.408929
+EPIC,spread score,5.000000,94.832041
+EPIC,spread score,7.500000,86.132644
+EPIC,spread score,10.000000,80.103359
+EPIC,spread score,12.500000,78.552972
+EPIC,spread score,15.000000,72.437554
+EPIC,spread score,17.500000,71.945367
+EPIC,spread score,20.000000,72.351421
+EPIC,spread score,22.500000,68.992248
+EPIC,spread score,25.000000,71.059432
+EPIC,spread score,27.500000,70.871506
+EPIC,spread score,30.000000,71.490095
+EPIC,spread score,32.500000,69.111509
+EPIC,spread score,35.000000,68.660022
+EPIC,spread score,37.500000,66.925065
+EPIC,spread score,40.000000,65.159345
+EPIC,spread score,42.500000,64.128287
+EPIC,spread score,45.000000,64.190353
+EPIC,spread score,47.500000,61.967904
+MIMIC,absolute change,5.000000,99.531835
+MIMIC,absolute change,7.500000,98.501873
+MIMIC,absolute change,10.000000,98.876404
+MIMIC,absolute change,12.500000,99.101124
+MIMIC,absolute change,15.000000,99.026217
+MIMIC,absolute change,17.500000,97.964395
+MIMIC,absolute change,20.000000,97.752809
+MIMIC,absolute change,22.500000,96.553222
+MIMIC,absolute change,25.000000,95.365169
+MIMIC,absolute change,27.500000,94.548008
+MIMIC,absolute change,30.000000,93.960674
+MIMIC,absolute change,32.500000,91.918755
+MIMIC,absolute change,35.000000,91.985783
+MIMIC,absolute change,37.500000,91.513109
+MIMIC,absolute change,40.000000,91.442861
+MIMIC,absolute change,42.500000,91.489145
+MIMIC,absolute change,45.000000,91.205760
+MIMIC,absolute change,47.500000,91.056620
+MIMIC,absolute change,50.000000,90.561798
+MIMIC,absolute change,52.500000,90.482135
+MIMIC,absolute change,55.000000,90.201933
+MIMIC,absolute change,57.500000,89.608897
+MIMIC,absolute change,60.000000,89.066551
+MIMIC,absolute change,62.500000,88.756554
+MIMIC,absolute change,64.345218,88.601033
+MIMIC,absolute change,65.000000,88.591184
+MIMIC,absolute change,67.500000,88.800931
+MIMIC,absolute change,70.000000,88.957391
+MIMIC,absolute change,72.500000,88.534344
+MIMIC,absolute change,75.000000,88.202247
+MIMIC,absolute change,77.500000,87.981292
+MIMIC,absolute change,80.000000,87.335242
+MIMIC,absolute change,82.500000,86.728347
+MIMIC,absolute change,85.000000,86.252479
+MIMIC,absolute change,87.500000,85.495403
+MIMIC,absolute change,90.000000,84.719858
+MIMIC,absolute change,92.500000,83.986233
+MIMIC,absolute change,95.000000,82.951761
+MIMIC,spread score,5.000000,100.000000
+MIMIC,spread score,7.500000,100.000000
+MIMIC,spread score,10.000000,99.875156
+MIMIC,spread score,12.500000,98.202247
+MIMIC,spread score,15.000000,97.003745
+MIMIC,spread score,17.500000,97.431782
+MIMIC,spread score,20.000000,96.067416
+MIMIC,spread score,22.500000,95.505618
+MIMIC,spread score,25.000000,95.744382
+MIMIC,spread score,27.500000,95.505618
+MIMIC,spread score,30.000000,95.880150
+MIMIC,spread score,32.500000,95.764909
+MIMIC,spread score,35.000000,95.184591
+MIMIC,spread score,37.500000,94.619226
+MIMIC,spread score,40.000000,94.434691
+MIMIC,spread score,42.500000,93.390615
+MIMIC,spread score,45.000000,93.338684
+MIMIC,spread score,47.500000,92.489651
+MIMIC,spread score,50.000000,91.460674
+MIMIC,spread score,52.500000,90.302301
+MIMIC,spread score,55.000000,90.194076
+MIMIC,spread score,57.500000,89.838788
+MIMIC,spread score,60.000000,89.513109
+MIMIC,spread score,62.500000,88.853933
+MIMIC,spread score,64.345218,88.769025
+MIMIC,spread score,65.000000,88.660328
+MIMIC,spread score,67.500000,88.716485
+MIMIC,spread score,70.000000,88.391653
+MIMIC,spread score,72.500000,88.240217
+MIMIC,spread score,75.000000,87.846442
+MIMIC,spread score,77.500000,87.531714
+MIMIC,spread score,80.000000,87.265918
+MIMIC,spread score,82.500000,86.641698
+MIMIC,spread score,85.000000,85.988103
+MIMIC,spread score,87.500000,85.308989
+MIMIC,spread score,90.000000,84.682191
+MIMIC,spread score,92.500000,83.986233
+MIMIC,spread score,95.000000,82.850384
+Queensland,absolute change,5.000000,100.000000
+Queensland,absolute change,7.500000,100.000000
+Queensland,absolute change,10.000000,100.000000
+Queensland,absolute change,12.500000,100.000000
+Queensland,absolute change,15.000000,100.000000
+Queensland,absolute change,17.500000,100.000000
+Queensland,absolute change,20.000000,100.000000
+Queensland,absolute change,22.500000,100.000000
+Queensland,absolute change,25.000000,100.000000
+Queensland,absolute change,27.500000,100.000000
+Queensland,absolute change,30.000000,100.000000
+Queensland,absolute change,32.500000,97.414350
+Queensland,absolute change,35.000000,97.599040
+Queensland,absolute change,37.500000,95.518207
+Queensland,absolute change,40.000000,95.798319
+Queensland,absolute change,42.500000,96.045477
+Queensland,absolute change,45.000000,95.922814
+Queensland,absolute change,47.500000,94.692614
+Queensland,absolute change,50.000000,94.257703
+Queensland,absolute change,52.500000,93.737495
+Queensland,absolute change,55.000000,93.445378
+Queensland,absolute change,57.500000,92.860796
+Queensland,absolute change,60.000000,92.156863
+Queensland,absolute change,62.500000,90.084034
+Queensland,absolute change,64.345218,89.303666
+Queensland,absolute change,65.000000,89.075630
+Queensland,spread score,5.000000,100.000000
+Queensland,spread score,7.500000,100.000000
+Queensland,spread score,10.000000,100.000000
+Queensland,spread score,12.500000,100.000000
+Queensland,spread score,15.000000,100.000000
+Queensland,spread score,17.500000,100.000000
+Queensland,spread score,20.000000,100.000000
+Queensland,spread score,22.500000,100.000000
+Queensland,spread score,25.000000,100.000000
+Queensland,spread score,27.500000,100.000000
+Queensland,spread score,30.000000,100.000000
+Queensland,spread score,32.500000,100.000000
+Queensland,spread score,35.000000,97.599040
+Queensland,spread score,37.500000,97.759104
+Queensland,spread score,40.000000,97.899160
+Queensland,spread score,42.500000,98.022739
+Queensland,spread score,45.000000,94.397759
+Queensland,spread score,47.500000,94.692614
+Queensland,spread score,50.000000,94.117647
+Queensland,spread score,52.500000,91.236495
+Queensland,spread score,55.000000,89.304813
+Queensland,spread score,57.500000,89.769821
+Queensland,spread score,60.000000,88.795518
+Queensland,spread score,62.500000,89.243697
+Queensland,spread score,64.345218,89.552154
+Queensland,spread score,65.000000,89.204913
+SIS,absolute change,5.000000,63.291139
+SIS,absolute change,7.500000,57.805907
+SIS,absolute change,10.000000,64.556962
+SIS,absolute change,12.500000,69.620253
+SIS,absolute change,15.000000,71.097046
+SIS,absolute change,17.500000,61.482821
+SIS,absolute change,20.000000,60.759494
+SIS,absolute change,22.500000,63.431786
+SIS,absolute change,25.000000,62.869198
+SIS,absolute change,27.500000,63.492520
+SIS,absolute change,30.000000,62.658228
+SIS,absolute change,32.500000,61.246349
+SIS,absolute change,35.000000,60.361664
+SIS,absolute change,37.500000,60.880048
+SIS,absolute change,40.000000,62.432188
+SIS,absolute change,42.500000,61.857781
+SIS,absolute change,45.000000,61.286920
+SIS,absolute change,47.500000,62.008661
+SIS,absolute change,50.000000,63.291139
+SIS,absolute change,52.500000,64.451477
+SIS,absolute change,55.000000,64.019946
+SIS,absolute change,57.500000,62.685746
+SIS,absolute change,60.000000,61.181435
+SIS,absolute change,62.500000,60.506329
+SIS,absolute change,64.345218,61.638883
+SIS,absolute change,65.000000,61.911717
+SIS,absolute change,67.500000,62.705110
+SIS,absolute change,70.000000,61.591320
+SIS,absolute change,72.500000,60.157137
+SIS,absolute change,75.000000,58.860759
+SIS,absolute change,77.500000,57.929767
+SIS,absolute change,80.000000,57.151899
+SIS,absolute change,82.500000,57.238205
+SIS,absolute change,85.000000,57.319434
+SIS,spread score,5.000000,49.367089
+SIS,spread score,7.500000,57.805907
+SIS,spread score,10.000000,62.025316
+SIS,spread score,12.500000,50.632911
+SIS,spread score,15.000000,57.805907
+SIS,spread score,17.500000,60.216998
+SIS,spread score,20.000000,64.240506
+SIS,spread score,22.500000,66.244726
+SIS,spread score,25.000000,62.025316
+SIS,spread score,27.500000,65.477560
+SIS,spread score,30.000000,63.713080
+SIS,spread score,32.500000,64.605648
+SIS,spread score,35.000000,63.833635
+SIS,spread score,37.500000,65.541491
+SIS,spread score,40.000000,65.031646
+SIS,spread score,42.500000,64.035741
+SIS,spread score,45.000000,63.291139
+SIS,spread score,47.500000,61.359094
+SIS,spread score,50.000000,62.025316
+SIS,spread score,52.500000,62.055455
+SIS,spread score,55.000000,60.989643
+SIS,spread score,57.500000,62.575674
+SIS,spread score,60.000000,64.135021
+SIS,spread score,62.500000,64.556962
+SIS,spread score,64.345218,63.825503
+SIS,spread score,65.000000,63.291139
+SIS,spread score,67.500000,60.947023
+SIS,spread score,70.000000,60.216998
+SIS,spread score,72.500000,60.912265
+SIS,spread score,75.000000,59.915612
+SIS,spread score,77.500000,59.167007
+SIS,spread score,80.000000,57.753165
+SIS,spread score,82.500000,57.204961
+SIS,spread score,85.000000,57.334326

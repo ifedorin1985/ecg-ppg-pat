@@ -46,3 +46,11 @@ The downloader verifies the published waveform checksums. Scoring verifies check
 ## Data and citation
 
 study_workflow/ contains the source scripts from the full pooled analysis, including the MOVER waveform pipeline. DATA_SOURCES.md cites the source datasets and their access terms. CITATION.cff records the author and institutional affiliation. Dataset and software citations are distinct.
+
+## Optical comparator and PAT confidence
+
+The follow-up tables compare PAT with a VitalDB-trained optical comparator on identical pairs, summarize the beat-index audit and provide the matched-coverage curves.
+
+    python -B study_workflow/bspc_elsevier/pat_followup/plot.py
+
+The figure uses the released aggregate CSV files. The waveform workflow uses the archived study directory structure and accesses source records locally. Use extract.py to rebuild feature and landmark summaries locally, then evaluate.py to rebuild the aggregate tables. The analysis scripts use NumPy, pandas, SciPy and scikit-learn.
